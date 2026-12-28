@@ -1961,8 +1961,8 @@
   },
   "BUN": {
     "station_name": "Butetown",
-    "latitude": null,
-    "longitude": null
+    "latitude": 51.4729,
+    "longitude": -3.1707
   },
   "BUO": {
     "station_name": "Bursledon",
