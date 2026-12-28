@@ -766,8 +766,8 @@
   },
   "BBZ": {
     "station_name": "Bristol Brabazon",
-    "latitude": null,
-    "longitude": null
+    "latitude": 51.5175,
+    "longitude": -2.5792
   },
   "BCB": {
     "station_name": "Burscough Bridge",
